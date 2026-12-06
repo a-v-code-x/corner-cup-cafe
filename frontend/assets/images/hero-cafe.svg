@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" role="img" aria-label="Warm sunlit café interior illustration with arched windows, oak tables, indoor greenery, and espresso bar">
+  <defs>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6EFE5"/>
+      <stop offset="55%" stop-color="#EDE2D3"/>
+      <stop offset="100%" stop-color="#DFCFBC"/>
+    </linearGradient>
+    <linearGradient id="sunWindow" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="65%" stop-color="#FBE9CC"/>
+      <stop offset="100%" stop-color="#F0C999"/>
+    </linearGradient>
+    <linearGradient id="sunBeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF5DF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFF5DF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="oakTable" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C88E5B"/>
+      <stop offset="100%" stop-color="#9A643A"/>
+    </linearGradient>
+    <linearGradient id="barCounter" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#704B35"/>
+      <stop offset="100%" stop-color="#513525"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFDDA6" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FFDDA6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Warm Plaster Wall & Floor -->
+  <rect width="1200" height="840" fill="url(#wallGrad)"/>
+  <rect y="580" width="1200" height="260" fill="#D6C1AA"/>
+  <path d="M0 580 L1200 580 L1200 605 L0 605 Z" fill="#C4AB92"/>
+
+  <!-- Tall Arched Windows -->
+  <g>
+    <path d="M90 540 L90 220 A145 145 0 0 1 380 220 L380 540 Z" fill="url(#sunWindow)" stroke="#4E3B2F" stroke-width="10"/>
+    <line x1="235" y1="75" x2="235" y2="540" stroke="#4E3B2F" stroke-width="7"/>
+    <line x1="90" y1="260" x2="380" y2="260" stroke="#4E3B2F" stroke-width="7"/>
+    <line x1="90" y1="400" x2="380" y2="400" stroke="#4E3B2F" stroke-width="7"/>
+
+    <path d="M440 540 L440 220 A145 145 0 0 1 730 220 L730 540 Z" fill="url(#sunWindow)" stroke="#4E3B2F" stroke-width="10"/>
+    <line x1="585" y1="75" x2="585" y2="540" stroke="#4E3B2F" stroke-width="7"/>
+    <line x1="440" y1="260" x2="730" y2="260" stroke="#4E3B2F" stroke-width="7"/>
+    <line x1="440" y1="400" x2="730" y2="400" stroke="#4E3B2F" stroke-width="7"/>
+  </g>
+
+  <!-- Soft Morning Sunbeams -->
+  <polygon points="100,200 375,200 790,840 290,840" fill="url(#sunBeam)"/>
+  <polygon points="450,200 725,200 1120,840 680,840" fill="url(#sunBeam)"/>
+
+  <!-- Coffee Bar & Shelves (Right) -->
+  <g transform="translate(770,150)">
+    <!-- Menu Shelf -->
+    <rect x="40" y="30" width="320" height="14" rx="4" fill="#6B4A35"/>
+    <rect x="65" y="-22" width="38" height="52" rx="6" fill="#FAF7F2" stroke="#C5B39F" stroke-width="2"/>
+    <rect x="115" y="-14" width="34" height="44" rx="6" fill="#B8502A"/>
+    <rect x="160" y="-26" width="42" height="56" rx="8" fill="#4E6B52"/>
+    <circle cx="255" cy="4" r="24" fill="#E3CEB4"/>
+    <rect x="295" y="-16" width="40" height="46" rx="5" fill="#231F1D"/>
+
+    <!-- Warm Pendant Lamps -->
+    <line x1="120" y1="-150" x2="120" y2="115" stroke="#231F1D" stroke-width="3"/>
+    <circle cx="120" cy="145" r="75" fill="url(#lampGlow)"/>
+    <path d="M84 140 Q120 96 156 140 Z" fill="#B8502A"/>
+
+    <line x1="285" y1="-150" x2="285" y2="115" stroke="#231F1D" stroke-width="3"/>
+    <circle cx="285" cy="145" r="75" fill="url(#lampGlow)"/>
+    <path d="M249 140 Q285 96 321 140 Z" fill="#B8502A"/>
+
+    <!-- Espresso Machine -->
+    <rect x="65" y="210" width="155" height="90" rx="10" fill="#2B2623"/>
+    <rect x="78" y="224" width="129" height="26" rx="4" fill="#D4AF7A"/>
+    <rect x="92" y="268" width="28" height="32" rx="4" fill="#FAF7F2"/>
+    <rect x="155" y="268" width="28" height="32" rx="4" fill="#FAF7F2"/>
+
+    <!-- Pour-Over Carafe -->
+    <path d="M265 255 L295 255 L306 300 L254 300 Z" fill="#FAF7F2" fill-opacity="0.85" stroke="#4E3B2F" stroke-width="3"/>
+    <path d="M260 282 L300 282 L305 298 L255 298 Z" fill="#5A3320"/>
+    <polygon points="256,225 304,225 288,255 272,255" fill="#FAF7F2" stroke="#B8502A" stroke-width="3"/>
+
+    <!-- Counter Base -->
+    <rect x="0" y="300" width="430" height="22" rx="6" fill="#C88E5B"/>
+    <rect x="10" y="322" width="420" height="175" fill="url(#barCounter)"/>
+    <g stroke="#8C6247" stroke-width="2" opacity="0.55">
+      <line x1="50" y1="334" x2="50" y2="485"/>
+      <line x1="100" y1="334" x2="100" y2="485"/>
+      <line x1="150" y1="334" x2="150" y2="485"/>
+      <line x1="200" y1="334" x2="200" y2="485"/>
+      <line x1="250" y1="334" x2="250" y2="485"/>
+      <line x1="300" y1="334" x2="300" y2="485"/>
+      <line x1="350" y1="334" x2="350" y2="485"/>
+    </g>
+  </g>
+
+  <!-- Potted Olive Tree by Window -->
+  <g transform="translate(80,450)">
+    <path d="M20 90 L90 90 L78 165 L32 165 Z" fill="#B8502A"/>
+    <rect x="15" y="82" width="80" height="14" rx="5" fill="#C9643D"/>
+    <path d="M55 82 Q50 10 38 -65" stroke="#5A4232" stroke-width="8" fill="none"/>
+    <path d="M53 20 Q80 -10 102 -32" stroke="#5A4232" stroke-width="5" fill="none"/>
+    <g fill="#4E6B52">
+      <ellipse cx="30" cy="-78" rx="18" ry="9" transform="rotate(-25 30 -78)"/>
+      <ellipse cx="52" cy="-95" rx="18" ry="9" transform="rotate(20 52 -95)"/>
+      <ellipse cx="18" cy="-42" rx="17" ry="8" transform="rotate(-35 18 -42)"/>
+      <ellipse cx="78" cy="-58" rx="18" ry="9" transform="rotate(30 78 -58)"/>
+      <ellipse cx="108" cy="-34" rx="17" ry="8" transform="rotate(15 108 -34)"/>
+      <ellipse cx="92" cy="-8" rx="16" ry="8" transform="rotate(-15 92 -8)"/>
+      <ellipse cx="42" cy="-22" rx="18" ry="9" transform="rotate(22 42 -22)"/>
+    </g>
+  </g>
+
+  <!-- Foreground Sunlit Café Table with Lattes & Pastries -->
+  <g transform="translate(185,530)">
+    <!-- Wooden Chairs -->
+    <rect x="-40" y="75" width="90" height="16" rx="6" fill="#8C5935"/>
+    <rect x="-32" y="91" width="12" height="150" fill="#6F4428"/>
+    <rect x="30" y="91" width="12" height="150" fill="#6F4428"/>
+    <path d="M-35 75 L-42 -25 Q0 -45 35 -25 L35 75" fill="none" stroke="#6F4428" stroke-width="11"/>
+
+    <rect x="380" y="75" width="90" height="16" rx="6" fill="#8C5935"/>
+    <rect x="388" y="91" width="12" height="150" fill="#6F4428"/>
+    <rect x="450" y="91" width="12" height="150" fill="#6F4428"/>
+    <path d="M395 75 L395 -25 Q430 -45 472 -25 L465 75" fill="none" stroke="#6F4428" stroke-width="11"/>
+
+    <!-- Oak Table -->
+    <rect x="200" y="90" width="26" height="175" fill="#4E3B2F"/>
+    <ellipse cx="213" cy="268" rx="95" ry="16" fill="#3B2C22"/>
+    <rect x="45" y="70" width="335" height="26" rx="10" fill="url(#oakTable)"/>
+
+    <!-- Latte Cups & Plate on Table -->
+    <ellipse cx="145" cy="70" rx="44" ry="8" fill="#FAF7F2" stroke="#D5C8B8" stroke-width="2"/>
+    <path d="M120 42 L170 42 L162 69 L128 69 Z" fill="#FAF7F2" stroke="#D5C8B8" stroke-width="2"/>
+    <path d="M168 48 Q182 48 180 58 Q178 66 164 64" fill="none" stroke="#FAF7F2" stroke-width="4"/>
+
+    <!-- Pastry Plate -->
+    <ellipse cx="268" cy="71" rx="58" ry="9" fill="#FAF7F2" stroke="#D5C8B8" stroke-width="2"/>
+    <path d="M236 66 Q252 38 282 46 Q300 54 294 68 Z" fill="#D58A41"/>
+    <path d="M248 64 Q264 46 286 54" fill="none" stroke="#B66927" stroke-width="3"/>
+
+    <!-- Ceramic Vase with Eucalyptus -->
+    <path d="M335 35 L360 35 L366 71 L329 71 Z" fill="#4E6B52"/>
+    <path d="M348 35 Q342 0 330 -24" stroke="#4E6B52" stroke-width="3" fill="none"/>
+    <path d="M348 35 Q358 4 370 -18" stroke="#4E6B52" stroke-width="3" fill="none"/>
+    <circle cx="332" cy="-10" r="9" fill="#6F8E73"/>
+    <circle cx="364" cy="-6" r="8" fill="#6F8E73"/>
+    <circle cx="348" cy="-22" r="9" fill="#4E6B52"/>
+  </g>
+</svg>

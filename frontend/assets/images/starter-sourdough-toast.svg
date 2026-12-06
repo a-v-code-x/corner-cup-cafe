@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Sourdough tartine topped with smashed avocado, poached egg, ricotta, and microgreens on ceramic plate">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF6EF"/>
+      <stop offset="100%" stop-color="#E9DDD0"/>
+    </linearGradient>
+    <linearGradient id="crust" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D49A5A"/>
+      <stop offset="100%" stop-color="#8F5528"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="420" cy="335" rx="235" ry="200" fill="#4E3B2F" opacity="0.16"/>
+
+  <!-- Handcrafted Ceramic Plate -->
+  <circle cx="400" cy="300" r="218" fill="#FCFBF7" stroke="#DFD4C4" stroke-width="6"/>
+  <circle cx="400" cy="300" r="168" fill="#F5EFE6" stroke="#EAE0D1" stroke-width="2"/>
+
+  <!-- Toasted Country Sourdough Slice -->
+  <path d="M235 280 C235 190, 565 185, 565 285 C565 385, 515 412, 400 412 C285 412, 235 385, 235 280 Z" fill="url(#crust)"/>
+  <path d="M254 282 C254 210, 546 205, 546 285 C546 368, 502 394, 400 394 C298 394, 254 368, 254 282 Z" fill="#EBD0A4"/>
+
+  <!-- Whipped Ricotta Spread -->
+  <ellipse cx="400" cy="302" rx="122" ry="74" fill="#FCF9F2"/>
+
+  <!-- Sliced Avocado Fan -->
+  <g>
+    <ellipse cx="348" cy="296" rx="52" ry="26" transform="rotate(-18 348 296)" fill="#6D9149"/>
+    <ellipse cx="378" cy="285" rx="54" ry="27" transform="rotate(-6 378 285)" fill="#81A659"/>
+    <ellipse cx="412" cy="286" rx="54" ry="27" transform="rotate(8 412 286)" fill="#93B768"/>
+    <ellipse cx="445" cy="298" rx="50" ry="25" transform="rotate(20 445 298)" fill="#7CA054"/>
+  </g>
+
+  <!-- Poached Egg & Chili Drizzle -->
+  <ellipse cx="402" cy="292" rx="46" ry="38" fill="#FFFFFF" stroke="#ECE6DA" stroke-width="2"/>
+  <circle cx="404" cy="290" r="21" fill="#F29F24"/>
+  <circle cx="397" cy="283" r="6" fill="#FFD378" opacity="0.8"/>
+
+  <!-- Microgreens & Chili Flakes -->
+  <g fill="#3E6139">
+    <ellipse cx="332" cy="252" rx="10" ry="5" transform="rotate(-30 332 252)"/>
+    <ellipse cx="465" cy="256" rx="11" ry="5" transform="rotate(28 465 256)"/>
+    <ellipse cx="352" cy="342" rx="9" ry="5" transform="rotate(15 352 342)"/>
+  </g>
+  <g fill="#B83B24">
+    <circle cx="384" cy="264" r="3"/>
+    <circle cx="424" cy="322" r="3.5"/>
+    <circle cx="445" cy="278" r="3"/>
+    <circle cx="355" cy="314" r="3"/>
+  </g>
+</svg>

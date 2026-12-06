@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Artisan ceramic cup with rosetta latte art on travertine saucer and linen">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F1E7"/>
+      <stop offset="100%" stop-color="#E7D8C5"/>
+    </linearGradient>
+    <radialGradient id="crema" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#B97B48"/>
+      <stop offset="70%" stop-color="#8B512B"/>
+      <stop offset="100%" stop-color="#69391B"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4A3425" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#4A3425" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Linen napkin corner -->
+  <polygon points="0,340 280,600 0,600" fill="#EFE6D8"/>
+  <line x1="25" y1="365" x2="255" y2="595" stroke="#DFD1BE" stroke-width="3" stroke-dasharray="10 8"/>
+
+  <!-- Soft sunlight diagonal -->
+  <polygon points="480,0 800,0 800,450 220,0" fill="#FFFDF8" opacity="0.45"/>
+
+  <!-- Saucer Shadow & Saucer -->
+  <ellipse cx="425" cy="340" rx="205" ry="185" fill="url(#shadow)"/>
+  <circle cx="400" cy="300" r="185" fill="#F9F5EE" stroke="#DDD1C0" stroke-width="5"/>
+  <circle cx="400" cy="300" r="142" fill="#F2ECE2" stroke="#E4DACB" stroke-width="2"/>
+
+  <!-- Brushed Brass Spoon -->
+  <g transform="translate(565, 290) rotate(28)">
+    <rect x="-12" y="-130" width="12" height="190" rx="6" fill="#C99E57"/>
+    <ellipse cx="-6" cy="-145" rx="22" ry="34" fill="#D7B26E" stroke="#B68A44" stroke-width="2"/>
+  </g>
+
+  <!-- Ceramic Cup Handle & Rim -->
+  <path d="M510 278 C578 278, 578 328, 510 328" fill="none" stroke="#FCF9F4" stroke-width="22" stroke-linecap="round"/>
+  <path d="M512 278 C572 278, 572 328, 512 328" fill="none" stroke="#E2D6C5" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="400" cy="300" r="126" fill="#FCF9F4" stroke="#E2D6C5" stroke-width="4"/>
+
+  <!-- Espresso Crema & Rosetta Latte Art -->
+  <circle cx="400" cy="300" r="108" fill="url(#crema)"/>
+  <g fill="#FAF4EA">
+    <path d="M400 222 C432 248, 434 272, 400 286 C366 272, 368 248, 400 222 Z"/>
+    <path d="M400 256 C446 274, 446 300, 400 314 C354 300, 354 274, 400 256 Z" opacity="0.96"/>
+    <path d="M400 292 C442 308, 442 332, 400 344 C358 332, 358 308, 400 292 Z" opacity="0.92"/>
+    <path d="M400 326 C428 338, 428 358, 400 370 C372 358, 372 338, 400 326 Z" opacity="0.88"/>
+    <path d="M400 218 L400 378" stroke="#8B512B" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Roasted Coffee Beans Accent -->
+  <g fill="#4E2F1E">
+    <ellipse cx="170" cy="180" rx="14" ry="9" transform="rotate(-30 170 180)"/>
+    <ellipse cx="204" cy="212" rx="13" ry="8" transform="rotate(24 204 212)"/>
+  </g>
+</svg>

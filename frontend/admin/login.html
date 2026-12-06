@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owner Login — The Corner Cup Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/images/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body class="admin-body" data-page-title="Admin Login">
+  <main class="login-shell">
+    <div class="login-card">
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem;">
+        <img class="brand-logo" data-logo-img src="/assets/images/logo-mark.svg" alt="Café logo mark">
+        <div>
+          <span class="brand-name" data-business-name>The Corner Cup Café</span>
+          <span class="brand-sub">Owner Admin Portal</span>
+        </div>
+      </div>
+
+      <h1 style="font-size: 1.8rem; margin-bottom: 0.45rem;">Sign In</h1>
+      <p class="field-hint" style="margin-top: 0; margin-bottom: 1.25rem;">Manage your menu, reservation requests, messages, and branding.</p>
+
+      <div id="demo-login-note" class="alert alert-warning" hidden>
+        <strong>Demo Mode Active:</strong> Sign in with the admin credentials configured in your environment (see <code>.env.example</code> / <code>README.md</code>).
+      </div>
+
+      <div id="login-error" class="alert alert-error" role="alert" hidden></div>
+
+      <form id="login-form" style="display: grid; gap: 1rem;">
+        <div class="form-field">
+          <label for="login-email">Admin Email</label>
+          <input id="login-email" name="email" class="form-control" type="email" required autocomplete="username" placeholder="admin@cornercup.demo">
+        </div>
+
+        <div class="form-field">
+          <label for="login-password">Password</label>
+          <div style="display: flex; gap: 0.5rem;">
+            <input id="login-password" name="password" class="form-control" type="password" required autocomplete="current-password" placeholder="Enter your password">
+            <button id="toggle-password" class="btn btn-soft btn-sm" type="button" aria-label="Show password">Show</button>
+          </div>
+        </div>
+
+        <button id="login-submit" class="btn btn-primary" type="submit" style="width: 100%; margin-top: 0.25rem;">
+          Sign In to Dashboard
+        </button>
+      </form>
+
+      <p style="margin-top: 1.35rem; margin-bottom: 0; text-align: center; font-size: 0.9rem;">
+        <a href="/" style="color: var(--color-text-muted); text-decoration: underline;">← Return to Public Website</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="/assets/js/site.js"></script>
+  <script src="/assets/js/admin-login.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Wild mushroom and thyme tagliatelle pasta in shallow stoneware bowl with parmesan">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5ECE0"/>
+      <stop offset="100%" stop-color="#E1CEB9"/>
+    </linearGradient>
+    <radialGradient id="sauce" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FFF5DF"/>
+      <stop offset="100%" stop-color="#E3CA9E"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="422" cy="336" rx="235" ry="198" fill="#4A3424" opacity="0.18"/>
+
+  <!-- Shallow Stoneware Bowl -->
+  <circle cx="400" cy="300" r="215" fill="#F9F4EC" stroke="#D5C5B3" stroke-width="7"/>
+  <circle cx="400" cy="300" r="172" fill="url(#sauce)"/>
+
+  <!-- Pasta Ribbons -->
+  <g fill="none" stroke="#E5B968" stroke-width="15" stroke-linecap="round">
+    <path d="M275 280 C310 210, 480 205, 515 285"/>
+    <path d="M268 318 C320 390, 495 385, 528 310"/>
+    <path d="M295 250 C360 295, 445 255, 495 330"/>
+    <path d="M300 345 C375 290, 435 355, 505 262"/>
+    <path d="M340 232 C395 260, 405 340, 455 365"/>
+  </g>
+  <g fill="none" stroke="#F6D58E" stroke-width="8" stroke-linecap="round">
+    <path d="M282 282 C315 218, 475 212, 510 288"/>
+    <path d="M302 342 C376 294, 435 352, 500 264"/>
+  </g>
+
+  <!-- Seared Wild Mushrooms -->
+  <g fill="#7A563D">
+    <path d="M335 262 C340 240, 372 240, 376 262 Z"/>
+    <rect x="351" y="260" width="9" height="14" rx="3" fill="#B58E6B"/>
+    <path d="M430 306 C435 284, 468 284, 472 306 Z"/>
+    <rect x="446" y="304" width="9" height="14" rx="3" fill="#B58E6B"/>
+    <path d="M372 340 C376 318, 408 318, 412 340 Z"/>
+  </g>
+
+  <!-- Fresh Thyme & Cracked Pepper -->
+  <g stroke="#4E6B52" stroke-width="3" fill="#4E6B52">
+    <line x1="392" y1="265" x2="438" y2="245"/>
+    <circle cx="404" cy="256" r="4"/>
+    <circle cx="418" cy="252" r="4"/>
+    <circle cx="430" cy="247" r="4"/>
+  </g>
+  <g fill="#322823">
+    <circle cx="388" cy="304" r="2.5"/>
+    <circle cx="420" cy="285" r="2.5"/>
+    <circle cx="350" cy="320" r="2"/>
+    <circle cx="445" cy="336" r="2.5"/>
+  </g>
+</svg>

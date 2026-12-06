@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — The Corner Cup Café</title>
+  <meta name="description" content="Small-batch espresso, sourdough bakes, and unhurried neighborhood plates. Browse our menu or request a table.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/images/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body data-page-title="Home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div id="demo-ribbon" class="demo-ribbon">
+    <span><strong>Demo Showcase:</strong> Fictional café brand &amp; demo illustrations for client pitches.</span>
+    <a href="/admin/login">Customize in Admin →</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/">
+        <img class="brand-logo" data-logo-img src="/assets/images/logo-mark.svg" alt="Café logo mark">
+        <span>
+          <span class="brand-name" data-business-name>The Corner Cup Café</span>
+          <span class="brand-sub">Roastery &amp; All-Day Kitchen</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul id="primary-nav-list" class="nav-links">
+          <li><a href="/" aria-current="page">Home</a></li>
+          <li><a href="/menu">Menu</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/gallery">Gallery</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li class="nav-item-mobile-only"><a href="/reservation">Reserve a Table</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm btn-reserve-nav" href="/reservation">Reserve a Table</a>
+        <button id="mobile-nav-toggle" class="mobile-toggle" type="button" aria-expanded="false" aria-controls="primary-nav-list" aria-label="Toggle navigation menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Neighborhood Espresso &amp; Kitchen</span>
+          <h1>Slow mornings, fresh sourdough &amp; hand-poured coffee.</h1>
+          <p class="lead" data-tagline>Small-batch espresso, sourdough bakes &amp; unhurried neighborhood plates.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/reservation">Reserve a Table</a>
+            <a class="btn btn-secondary" href="/menu">Explore Full Menu</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <span class="hero-meta-label">Visit Us</span>
+              <span class="hero-meta-value" data-address>18 Maple Corner, Indiranagar 12th Main, Bengaluru</span>
+            </div>
+            <div>
+              <span class="hero-meta-label">Quick Chat</span>
+              <a class="hero-meta-value" data-whatsapp-link href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">
+                Message on <span class="nowrap">WhatsApp&nbsp;→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-frame">
+            <img src="/assets/images/hero-cafe.svg" alt="Warm sunlit café interior illustration with arched windows, oak tables, indoor olive tree, and espresso bar">
+          </div>
+          <span class="hero-caption-pill">Demo artwork — replace with your café photos</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="highlights-grid">
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">☕</div>
+            <h3>Small-Batch Arabica</h3>
+            <p class="menu-card-desc">Roasted weekly for balanced chocolate-nut sweetness in espresso shots and delicate single-estate V60 pours.</p>
+          </article>
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">🥖</div>
+            <h3>48-Hour Sourdough Bakehouse</h3>
+            <p class="menu-card-desc">Wild-fermented loaves, cultured butter croissants, and seasonal tarts baked fresh before doors open at 8 AM.</p>
+          </article>
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">🌿</div>
+            <h3>Welcoming Table &amp; Patio</h3>
+            <p class="menu-card-desc">Sunlit window tables for unhurried brunches, catch-ups over chai, and quiet morning reading.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Fresh From the Bar &amp; Kitchen</span>
+            <h2>Featured Favorites</h2>
+          </div>
+          <a class="btn btn-soft" href="/menu">View All Menu Items →</a>
+        </div>
+        <div id="featured-menu-grid" class="cards-grid" aria-live="polite">
+          <div class="empty-state" style="grid-column: 1 / -1;">Loading featured menu items...</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container split-grid">
+        <div class="split-frame">
+          <img src="/assets/images/about-barista-craft.svg" alt="Barista pouring hot water from copper gooseneck kettle over V60 dripper">
+        </div>
+        <div>
+          <span class="eyebrow">Our Craft &amp; Story</span>
+          <h2>Warm hospitality built around daily rituals.</h2>
+          <p class="lead">
+            Designed as an everyday neighborhood living room, <span data-business-name>The Corner Cup Café</span> brings together thoughtful specialty coffee, scratch bakery plates, and attentive service.
+          </p>
+          <p>
+            From morning cardamom chai to late-afternoon mushroom tagliatelle, every dish is prepared to order with seasonal ingredients.
+          </p>
+          <div class="hero-actions" style="margin-bottom: 0;">
+            <a class="btn btn-secondary" href="/about">Read Our Story</a>
+            <a class="btn btn-whatsapp" data-whatsapp-link href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">
+              WhatsApp Enquiry
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Inside the Café</span>
+            <h2>Moments &amp; Plates</h2>
+          </div>
+          <a class="btn btn-soft" href="/gallery">Browse Full Gallery →</a>
+        </div>
+        <div class="gallery-grid">
+          <a class="gallery-tile" href="/gallery">
+            <img src="/assets/images/coffee-latte.svg" alt="Ceramic cup of flat white with rosetta latte art">
+            <div class="gallery-tile-caption">House Flat White</div>
+          </a>
+          <a class="gallery-tile" href="/gallery">
+            <img src="/assets/images/starter-sourdough-toast.svg" alt="Sourdough avocado poached egg tartine">
+            <div class="gallery-tile-caption">Sourdough Tartine</div>
+          </a>
+          <a class="gallery-tile" href="/gallery">
+            <img src="/assets/images/dessert-croissant-tart.svg" alt="Butter croissant and fig almond tart on marble board">
+            <div class="gallery-tile-caption">Morning Viennoiserie</div>
+          </a>
+          <a class="gallery-tile" href="/gallery">
+            <img src="/assets/images/beverage-iced-tonic.svg" alt="Iced Valencia orange espresso tonic with rosemary">
+            <div class="gallery-tile-caption">Citrus Espresso Tonic</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Guest Voices (Sample Demo Reviews)</span>
+            <h2>Loved by Morning Regulars</h2>
+          </div>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">“Their sourdough avocado tartine and V60 pour-over have become our Sunday ritual. Bright, calm space and friendly baristas.”</p>
+            <span class="review-author">— Ananya R. · Sample Demo Review</span>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">“Warm butter croissants straight from the oven at 8:30 AM and a spiced masala chai that actually tastes freshly crushed.”</p>
+            <span class="review-author">— Kabir M. · Sample Demo Review</span>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">“Requested a window table for four online and got a prompt confirmation call. The wild mushroom tagliatelle is wonderful.”</p>
+            <span class="review-author">— Divya S. · Sample Demo Review</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-grid">
+        <div class="card-panel">
+          <span class="eyebrow">Plan Your Visit</span>
+          <h2>Opening Hours &amp; Location</h2>
+          <p class="menu-card-desc" style="margin-bottom: 1.25rem;" data-address>
+            18 Maple Corner, Indiranagar 12th Main, Bengaluru 560038
+          </p>
+          <ul class="hours-list" data-hours-list>
+            <li class="hours-row"><span>Monday – Friday</span><strong>8:00 AM – 10:00 PM</strong></li>
+            <li class="hours-row"><span>Saturday – Sunday</span><strong>7:30 AM – 11:00 PM</strong></li>
+          </ul>
+          <div class="hero-actions" style="margin-bottom: 0;">
+            <a class="btn btn-primary" href="/reservation">Request a Table</a>
+            <a class="btn btn-secondary" data-map-link href="https://maps.google.com/?q=Indiranagar+12th+Main+Bengaluru" target="_blank" rel="noopener noreferrer">
+              Open in Maps ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="card-panel">
+          <span class="eyebrow">Reach Us Directly</span>
+          <h2>Have a Question or Group Booking?</h2>
+          <p class="lead">Call us, send an enquiry online, or start a quick conversation on WhatsApp.</p>
+          <p><strong>Phone:</strong> <a data-phone href="tel:+919876543210">+91 98765 43210</a></p>
+          <p><strong>Email:</strong> <a data-email href="mailto:hello@cornercup.demo">hello@cornercup.demo</a></p>
+          <div class="hero-actions" style="margin-bottom: 0;">
+            <a class="btn btn-whatsapp" data-whatsapp-link href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">
+              Chat on WhatsApp
+            </a>
+            <a class="btn btn-soft" href="/contact">Contact Form →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="brand-name" style="color:#fff; margin-bottom: 0.6rem;" data-business-name>The Corner Cup Café</h3>
+          <p style="font-size: 0.92rem; color: #C9BEB2; max-width: 34ch;" data-tagline>
+            Small-batch espresso, sourdough bakes &amp; unhurried neighborhood plates.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/menu">Menu</a></li>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/gallery">Gallery</a></li>
+            <li><a href="/reservation">Reserve a Table</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Connect</h4>
+          <ul class="footer-links">
+            <li><a data-phone href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><a data-email href="mailto:hello@cornercup.demo">hello@cornercup.demo</a></li>
+            <li><a data-whatsapp-link href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">WhatsApp Chat</a></li>
+            <li><a data-map-link href="https://maps.google.com" target="_blank" rel="noopener noreferrer">Google Maps Directions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Social &amp; Owner</h4>
+          <ul class="footer-links">
+            <li><a data-social-instagram href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a data-social-facebook href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="/contact">Contact &amp; Privacy</a></li>
+            <li><a href="/admin/login">Owner Admin Portal</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 <span data-business-name>The Corner Cup Café</span> (Fictional Demo Showcase)</span>
+        <span>Built as a customizable restaurant &amp; café web platform.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-fab" data-whatsapp-link href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg class="whatsapp-fab-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42Zm-8.46 18.3h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.86 9.88Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+    </svg>
+    <span>WhatsApp Us</span>
+  </a>
+
+  <script src="/assets/js/site.js"></script>
+  <script src="/assets/js/home.js"></script>
+</body>
+</html>

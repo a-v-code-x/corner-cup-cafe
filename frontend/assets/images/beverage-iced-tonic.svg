@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Tall ribbed glass of iced orange espresso tonic garnished with citrus wheel and rosemary">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF4EB"/>
+      <stop offset="100%" stop-color="#E7D3BC"/>
+    </linearGradient>
+    <linearGradient id="tonic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3E2113"/>
+      <stop offset="32%" stop-color="#8A441F"/>
+      <stop offset="68%" stop-color="#E68B38"/>
+      <stop offset="100%" stop-color="#F7C76B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="420" cy="512" rx="145" ry="28" fill="#5A3E2A" opacity="0.22"/>
+
+  <!-- Rosemary Sprig behind glass -->
+  <path d="M470 215 Q510 130 538 78" stroke="#4E6B52" stroke-width="5" fill="none"/>
+  <g stroke="#4E6B52" stroke-width="4" stroke-linecap="round">
+    <line x1="494" y1="165" x2="522" y2="152"/>
+    <line x1="506" y1="142" x2="482" y2="122"/>
+    <line x1="518" y1="118" x2="546" y2="108"/>
+    <line x1="528" y1="98" x2="508" y2="82"/>
+  </g>
+
+  <!-- Dehydrated Citrus Wheel -->
+  <circle cx="322" cy="182" r="52" fill="#DC7B2B" stroke="#9B4C15" stroke-width="5"/>
+  <circle cx="322" cy="182" r="40" fill="#F29E44"/>
+  <g stroke="#FCE3BA" stroke-width="3">
+    <line x1="322" y1="142" x2="322" y2="222"/>
+    <line x1="282" y1="182" x2="362" y2="182"/>
+    <line x1="294" y1="154" x2="350" y2="210"/>
+    <line x1="294" y1="210" x2="350" y2="154"/>
+  </g>
+
+  <!-- Tall Ribbed Glass -->
+  <path d="M310 175 L490 175 L468 498 C466 512, 334 512, 332 498 Z" fill="#FFFFFF" fill-opacity="0.45" stroke="#D5C8B8" stroke-width="4"/>
+  <path d="M322 225 L478 225 L458 486 C456 496, 344 496, 342 486 Z" fill="url(#tonic)"/>
+
+  <!-- Crystal Ice Cubes -->
+  <rect x="342" y="232" width="54" height="52" rx="10" transform="rotate(-10 369 258)" fill="#FFFFFF" fill-opacity="0.42" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="404" y="246" width="52" height="52" rx="10" transform="rotate(14 430 272)" fill="#FFFFFF" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="366" y="305" width="56" height="52" rx="10" transform="rotate(6 394 331)" fill="#FFFFFF" fill-opacity="0.32" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- Glass Vertical Fluting & Effervescent Bubbles -->
+  <g stroke="#FFFFFF" stroke-width="2" opacity="0.42">
+    <line x1="355" y1="190" x2="365" y2="482"/>
+    <line x1="400" y1="190" x2="400" y2="485"/>
+    <line x1="445" y1="190" x2="435" y2="482"/>
+  </g>
+  <g fill="#FFF7DF" opacity="0.8">
+    <circle cx="378" cy="442" r="4"/>
+    <circle cx="422" cy="410" r="3"/>
+    <circle cx="395" cy="378" r="3.5"/>
+    <circle cx="436" cy="456" r="2.5"/>
+  </g>
+</svg>

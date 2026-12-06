@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Steaming spiced masala chai in stoneware mug with cardamom, cinnamon stick, and star anise">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5EDE0"/>
+      <stop offset="100%" stop-color="#DFC8AD"/>
+    </linearGradient>
+    <linearGradient id="mug" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D7BFA8"/>
+      <stop offset="50%" stop-color="#EAD8C5"/>
+      <stop offset="100%" stop-color="#BA9D83"/>
+    </linearGradient>
+    <radialGradient id="chai" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#E7C39A"/>
+      <stop offset="75%" stop-color="#B97D49"/>
+      <stop offset="100%" stop-color="#8D5529"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="405" cy="488" rx="195" ry="42" fill="#6F4C35" opacity="0.22"/>
+
+  <!-- Wooden Coaster -->
+  <ellipse cx="400" cy="472" rx="175" ry="38" fill="#A86E42" stroke="#7A4C2A" stroke-width="4"/>
+
+  <!-- Mug Handle -->
+  <path d="M510 268 C588 268, 588 395, 496 398" fill="none" stroke="#CBB198" stroke-width="24" stroke-linecap="round"/>
+
+  <!-- Stoneware Mug Body -->
+  <path d="M275 215 L525 215 L502 448 C498 474, 302 474, 298 448 Z" fill="url(#mug)"/>
+  <ellipse cx="400" cy="215" rx="125" ry="36" fill="#FAF4EB" stroke="#CEB69E" stroke-width="4"/>
+  <ellipse cx="400" cy="220" rx="112" ry="29" fill="url(#chai)"/>
+
+  <!-- Cinnamon Dusting & Cardamom Garnish -->
+  <circle cx="385" cy="216" r="4" fill="#7D3B1E"/>
+  <circle cx="404" cy="224" r="3" fill="#7D3B1E"/>
+  <circle cx="418" cy="214" r="3.5" fill="#7D3B1E"/>
+  <circle cx="394" cy="228" r="2.5" fill="#7D3B1E"/>
+
+  <!-- Gentle Steam Ribbons -->
+  <path d="M355 170 C335 130, 380 105, 360 65" fill="none" stroke="#FAF7F2" stroke-width="6" stroke-linecap="round" opacity="0.72"/>
+  <path d="M405 162 C425 122, 385 95, 408 55" fill="none" stroke="#FAF7F2" stroke-width="7" stroke-linecap="round" opacity="0.8"/>
+  <path d="M450 175 C468 140, 435 112, 452 78" fill="none" stroke="#FAF7F2" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Cinnamon Stick & Star Anise on Table -->
+  <g transform="translate(135, 445) rotate(-14)">
+    <rect width="120" height="22" rx="11" fill="#8C4A27"/>
+    <circle cx="115" cy="11" r="9" fill="#5D2E15"/>
+  </g>
+  <g transform="translate(615, 468)" fill="#6B3D24">
+    <polygon points="0,-24 7,-7 24,-4 10,8 14,25 0,15 -14,25 -10,8 -24,-4 -7,-7"/>
+  </g>
+  <g fill="#5C7A52">
+    <ellipse cx="565" cy="495" rx="14" ry="8" transform="rotate(20 565 495)"/>
+    <ellipse cx="595" cy="512" rx="13" ry="7" transform="rotate(-18 595 512)"/>
+  </g>
+</svg>

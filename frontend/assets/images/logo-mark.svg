@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="The Corner Cup Café emblem">
+  <rect width="64" height="64" rx="16" fill="#231F1D"/>
+  <path d="M18 28 H42 V36 C42 43 37 48 30 48 C23 48 18 43 18 36 Z" fill="#FAF7F2"/>
+  <path d="M42 30 H45 C48.5 30 50.5 32.5 50.5 35.5 C50.5 38.5 48.5 41 45 41 H42" fill="none" stroke="#FAF7F2" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="15" y="49" width="30" height="3.2" rx="1.6" fill="#B8502A"/>
+  <path d="M25 22 C23 18 27 15 25 11" fill="none" stroke="#B8502A" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M33 22 C31 18 35 15 33 11" fill="none" stroke="#FAF7F2" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

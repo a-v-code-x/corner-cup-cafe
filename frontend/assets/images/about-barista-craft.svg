@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Hand-poured V60 coffee using copper gooseneck kettle over glass carafe">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6EFE6"/>
+      <stop offset="100%" stop-color="#DFCCB6"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DF8E5C"/>
+      <stop offset="100%" stop-color="#A65229"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Timber Counter -->
+  <rect y="455" width="800" height="145" fill="#B58052"/>
+  <line x1="0" y1="455" x2="800" y2="455" stroke="#8C5D36" stroke-width="5"/>
+
+  <!-- Glass Carafe & V60 Dripper -->
+  <path d="M235 335 L335 335 L368 455 L202 455 Z" fill="#FAF7F2" fill-opacity="0.78" stroke="#6B5A4E" stroke-width="4"/>
+  <path d="M214 398 L356 398 L366 452 L204 452 Z" fill="#4D2917"/>
+  <!-- Handle -->
+  <path d="M342 355 C382 355, 382 435, 355 435" fill="none" stroke="#6B5A4E" stroke-width="5"/>
+  <!-- Ceramic Dripper -->
+  <polygon points="215,248 355,248 312,335 258,335" fill="#FCF8F2" stroke="#D2C2B0" stroke-width="4"/>
+  <ellipse cx="285" cy="248" rx="70" ry="14" fill="#E6D8C7"/>
+  <ellipse cx="285" cy="252" rx="54" ry="10" fill="#5B331E"/>
+
+  <!-- Copper Gooseneck Kettle -->
+  <g transform="translate(475, 165) rotate(-18)">
+    <!-- Handle -->
+    <path d="M125 22 C175 22, 175 110, 125 112" fill="none" stroke="#231F1D" stroke-width="14" stroke-linecap="round"/>
+    <!-- Body -->
+    <path d="M15 20 L115 20 L135 128 L-5 128 Z" fill="url(#copper)"/>
+    <rect x="28" y="6" width="74" height="14" rx="5" fill="#231F1D"/>
+    <!-- Gooseneck Spout -->
+    <path d="M2 108 C-55 115, -75 25, -135 20" fill="none" stroke="url(#copper)" stroke-width="14" stroke-linecap="round"/>
+  </g>
+
+  <!-- Hot Water Pour Stream & Bloom Steam -->
+  <path d="M350 202 C335 220, 310 232, 290 250" fill="none" stroke="#FFFDF9" stroke-width="5" stroke-linecap="round"/>
+  <path d="M262 215 C248 188, 275 168, 260 142" fill="none" stroke="#FAF7F2" stroke-width="5" stroke-linecap="round" opacity="0.72"/>
+  <path d="M308 212 C324 185, 298 162, 314 134" fill="none" stroke="#FAF7F2" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Small Ceramic Bean Dish -->
+  <ellipse cx="560" cy="452" rx="68" ry="18" fill="#FAF7F2" stroke="#D5C8B8" stroke-width="3"/>
+  <g fill="#4B2B1A">
+    <ellipse cx="535" cy="446" rx="10" ry="6" transform="rotate(-15 535 446)"/>
+    <ellipse cx="558" cy="442" rx="10" ry="6" transform="rotate(20 558 442)"/>
+    <ellipse cx="582" cy="448" rx="10" ry="6" transform="rotate(-25 582 448)"/>
+    <ellipse cx="552" cy="452" rx="10" ry="6" transform="rotate(10 552 452)"/>
+  </g>
+</svg>
