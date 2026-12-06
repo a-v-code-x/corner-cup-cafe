@@ -21,6 +21,7 @@ The default seed launches a fictional demo showcase — **The Corner Cup Café**
   - Contact message inbox with Read/Unread toggles.
   - White-label Brand & Theme Customizer (business name, currency, hours, WhatsApp number, accent/background palette presets).
 
+## visit site : https://corner-cup-cafe.onrender.com
 ## Quick Start
 
 See [docs/SETUP.md](docs/SETUP.md) for local setup, [docs/API.md](docs/API.md) for API endpoints, and [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for production hosting.
