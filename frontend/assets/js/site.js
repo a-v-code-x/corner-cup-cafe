@@ -116,10 +116,26 @@ window.CornerCup = (() => {
 
   function applyThemeColors(colors) {
     if (!colors) return;
+    const isPlace = document.documentElement.dataset.type === "place";
+    const isLegacyDefault =
+      (colors.accent || "").toUpperCase() === "#B8502A" &&
+      (colors.background || "").toUpperCase() === "#FAF7F2";
+    if (isPlace && isLegacyDefault) {
+      return;
+    }
     const root = document.documentElement.style;
-    if (colors.accent) root.setProperty("--color-accent", colors.accent);
+    if (colors.accent) {
+      root.setProperty("--color-accent", colors.accent);
+      if (isPlace) {
+        root.setProperty("--p-accent", colors.accent);
+        root.setProperty("--p-action", colors.accent);
+      }
+    }
     if (colors.accent_hover) root.setProperty("--color-accent-hover", colors.accent_hover);
-    if (colors.background) root.setProperty("--color-bg", colors.background);
+    if (colors.background) {
+      root.setProperty("--color-bg", colors.background);
+      if (isPlace) root.setProperty("--p-bg", colors.background);
+    }
     if (colors.surface) root.setProperty("--color-surface", colors.surface);
     if (colors.text) root.setProperty("--color-text", colors.text);
     if (colors.secondary) root.setProperty("--color-secondary", colors.secondary);
@@ -166,11 +182,16 @@ window.CornerCup = (() => {
     hoursContainers.forEach((list) => {
       list.replaceChildren();
       (settings.opening_hours || []).forEach((row) => {
-        const li = el("li", { className: "hours-row" }, [
-          el("span", { textContent: row.days }),
-          el("strong", { textContent: row.hours }),
-        ]);
-        list.appendChild(li);
+        if (list.tagName === "DL") {
+          list.appendChild(el("dt", { textContent: row.days }));
+          list.appendChild(el("dd", { textContent: row.hours }));
+        } else {
+          const li = el("li", { className: "hours-row" }, [
+            el("span", { textContent: row.days }),
+            el("strong", { textContent: row.hours }),
+          ]);
+          list.appendChild(li);
+        }
       });
     });
 
@@ -189,8 +210,8 @@ window.CornerCup = (() => {
     }
 
     const pagePrefix = document.body.getAttribute("data-page-title");
-    if (pagePrefix) {
-      document.title = `${pagePrefix} — ${settings.business_name}`;
+    if (pagePrefix && settings.business_name && settings.business_name !== "The Corner Cup Café") {
+      document.title = `${pagePrefix}: ${settings.business_name}`;
     }
   }
 
@@ -219,12 +240,12 @@ window.CornerCup = (() => {
   }
 
   function renderMenuCard(item, currencySymbol = "₹") {
-    const badges = [];
+    const tags = [];
     if (item.is_featured) {
-      badges.push(el("span", { className: "badge badge-featured", textContent: "House Pick" }));
+      tags.push(el("span", { textContent: "House pick" }));
     }
     if (item.is_vegetarian) {
-      badges.push(el("span", { className: "badge badge-veg", textContent: "● Veg" }));
+      tags.push(el("span", { textContent: "Vegetarian" }));
     }
 
     const imageSrc = resolveAssetUrl(item.image_url || "/assets/images/coffee-latte.svg");
@@ -232,14 +253,13 @@ window.CornerCup = (() => {
       src: imageSrc,
       alt: `${item.name} — ${item.category_name || "Menu item"}`,
       loading: "lazy",
+      decoding: "async",
     });
 
-    const media = el("div", { className: "menu-card-media" }, [
-      imgEl,
-      badges.length ? el("div", { className: "badge-row" }, badges) : null,
-    ]);
+    const media = el("div", { className: "menu-card-media" }, [imgEl]);
 
-    const body = el("div", { className: "menu-card-body" }, [
+    return el("article", { className: "menu-card" }, [
+      media,
       item.category_name
         ? el("div", { className: "menu-card-cat", textContent: item.category_name })
         : null,
@@ -249,11 +269,10 @@ window.CornerCup = (() => {
       ]),
       el("p", {
         className: "menu-card-desc",
-        textContent: item.description || "Freshly prepared to order.",
+        textContent: item.description || "Prepared to order.",
       }),
+      tags.length ? el("div", { className: "menu-card-tags" }, tags) : null,
     ]);
-
-    return el("article", { className: "menu-card" }, [media, body]);
   }
 
   function initNavigation() {

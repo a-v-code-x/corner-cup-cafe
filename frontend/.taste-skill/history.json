@@ -1,0 +1,47 @@
+{
+ "palettes": [
+  "clay-pine"
+ ],
+ "types": [
+  "outfit"
+ ],
+ "dealt": [
+  "outfit",
+  "besley",
+  "figtree"
+ ],
+ "photos": [
+  {
+   "trade": "cafe",
+   "draft": true,
+   "lead": "m147143894",
+   "ids": [
+    "m147143894",
+    "m61713028",
+    "m61713103",
+    "m189498721",
+    "c141",
+    "m201752739",
+    "m187311853",
+    "m28989985",
+    "m147143943",
+    "m62054123",
+    "m61714648",
+    "m147143898"
+   ],
+   "sections": [
+    "hero",
+    "bar",
+    "bar",
+    "coffee",
+    "coffee",
+    "beans",
+    "beans",
+    "hands",
+    "roast"
+   ],
+   "seed": "l7yolu",
+   "at": "2026-12-06T10:42:13.666Z"
+  }
+ ]
+}
